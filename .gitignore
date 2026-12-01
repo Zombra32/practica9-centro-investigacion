@@ -1,0 +1,6 @@
+# Generados por NetBeans / Ant
+/build/
+/dist/
+
+# Configuración local de NetBeans (rutas y preferencias personales)
+/nbproject/private/
